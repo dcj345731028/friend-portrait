@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>朋友眼里的我 · 你在朋友眼里是什么系人格？</title>
+<meta name="description" content="从一条深夜消息开始，12 道题看看你在朋友眼里是什么系人格。48 种专属结果卡，测完可以保存分享。">
+<meta name="theme-color" content="#f8f3ed">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23272241'/%3E%3Ccircle cx='20' cy='22' r='7' fill='%23ffe8ac'/%3E%3Ccircle cx='44' cy='22' r='7' fill='%23e6dcff'/%3E%3Ccircle cx='20' cy='42' r='7' fill='%23dfeef8'/%3E%3Ccircle cx='44' cy='42' r='7' fill='%23ffdce7'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="朋友眼里的我">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="朋友眼里的我 · 你在朋友眼里是什么系人格？">
+<meta property="og:description" content="从一条深夜消息开始，12 道题看看你在朋友眼里是什么系人格。">
+<meta property="og:url" content="https://dcj345731028.github.io/friend-portrait/">
+<meta property="og:image" content="https://dcj345731028.github.io/friend-portrait/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="朋友眼里的我 · 你在朋友眼里是什么系人格？">
+<meta name="twitter:description" content="12 道题，48 种结果卡，看看你在朋友眼里是什么系人格。">
+<meta name="twitter:image" content="https://dcj345731028.github.io/friend-portrait/og.jpg">
+<style>
+*{box-sizing:border-box} [hidden]{display:none!important}
+body{margin:0;color:#332b47;background:radial-gradient(ellipse at 15% 8%,#fbe5e6,transparent 48%),radial-gradient(ellipse at 90% 70%,#e2dbff,transparent 65%),#f8f3ed;font:16px/1.65 system-ui,sans-serif;min-height:100svh}
+main{max-width:530px;margin:auto;padding:24px 15px 40px}
+#app{position:relative}
+section{padding:clamp(18px,5vw,32px);border:1px solid #fff;border-radius:29px;background:#fffcf8;box-shadow:0 16px 55px #39225318}
+.art{background:linear-gradient(145deg,#272241,#594477);color:#ffe6b3;border-radius:19px;padding:36px 10px;text-align:center;font-size:clamp(24px,8vw,43px);letter-spacing:.12em;margin-bottom:22px}
+small{color:#655673} h1,h2{margin:8px 0 14px;line-height:1.27}h1:focus,h2:focus{outline:none} h1{font-size:clamp(29px,8vw,43px)} p{margin:0 0 16px}
+button,a.download{font:inherit;color:inherit;min-height:46px;border:1px solid #dfd2e8;border-radius:13px;background:#fcf7ff;padding:9px 13px;cursor:pointer;text-decoration:none;text-align:center} button:focus-visible,a:focus-visible{outline:3px solid #855cc1;outline-offset:2px}
+.primary,a.primary{background:#50396e;color:white;border-color:#50396e;width:100%;display:block} button:disabled{opacity:.45;cursor:default}
+.choices{display:grid;gap:9px;margin:18px 0}.choices button{text-align:left}.choices button[aria-checked=true]{background:#eadcfb;border-color:#8e6ab1}
+.row{display:flex;gap:8px;margin-top:11px}.row>*{flex:1}progress{accent-color:#715193;width:100%;height:10px}img{display:block;width:100%;border-radius:16px;margin:12px 0} .hint{margin:12px 0 0}
+
+.toolbar{display:flex;justify-content:flex-end;margin-bottom:10px}
+.toolbar button{background:#fffcf8;font-size:14px}
+.choices button{position:relative;padding-right:36px;transition:background .18s,border-color .18s}
+.choices button[aria-pressed=true]::after{content:'✓';position:absolute;right:13px;top:50%;transform:translateY(-50%);font-weight:bold;color:#50396e}
+.picked{animation:pick .23s ease-out}
+.question-in{animation:enter .26s ease-out both}
+.result-in{animation:enter .46s cubic-bezier(.2,.75,.3,1) both}
+@keyframes pick{50%{transform:scale(.985)}}
+@keyframes enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.musicbar{display:flex;justify-content:center;margin-top:6px}
+.musicbar button{font-size:13px;padding:7px 16px;min-height:40px;border-radius:22px;background:#fffcf8;color:#655673}
+.desktop-hint{display:none}
+@media (min-width:700px){body{background-image:radial-gradient(rgba(80,57,110,.10) 1px,transparent 1px),radial-gradient(rgba(133,92,193,.13) 1px,transparent 1px),radial-gradient(ellipse at 15% 8%,#fbe5e6,transparent 48%),radial-gradient(ellipse at 90% 70%,#e2dbff,transparent 65%),#f8f3ed;background-size:32px 32px,32px 32px,auto,auto,auto;background-position:0 0,16px 16px,0 0,0 0,0 0}.desktop-hint{display:block;text-align:center;margin-top:16px;font-size:12px;color:#7a6b8c}}
+button,a.download{position:relative;overflow:hidden;transition:transform .16s ease,background .2s ease,border-color .2s ease}
+button:not(:disabled):active{transform:scale(.96)}
+.ripple{position:absolute;border-radius:50%;pointer-events:none;transform:scale(0);background:rgba(80,57,110,.20);animation:ripple .58s ease-out forwards}
+.primary .ripple,.download .ripple{background:rgba(255,255,255,.5)}
+@keyframes ripple{to{transform:scale(1);opacity:0}}
+.fingerprint{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 18px}
+.fingerprint span{font-size:12px;line-height:1.5;padding:4px 9px;border-radius:20px;background:#f7f0ff;border:1px solid #dfd2e8;color:#655673}
+.badge{display:inline-block;font-size:12px;padding:2px 9px;border-radius:20px;background:#50396e;color:#fff;margin-left:8px;vertical-align:middle}
+.badge.muted{background:#dfd2e8;color:#4c3a63}
+.confetti{position:absolute;top:-12px;width:8px;height:8px;border-radius:2px;pointer-events:none;animation:fall var(--dur) linear var(--delay) both}
+@keyframes fall{0%{transform:translateY(0) rotate(0);opacity:0}12%{opacity:1}100%{transform:translateY(var(--dist)) rotate(540deg);opacity:0}}
+@media(prefers-reduced-motion:reduce){.picked,.question-in,.result-in{animation:none}.choices button{transition:none}}
+</style>
+</head>
+<body>
+<main><section id="app"></section><div class="musicbar"><button id="music" aria-pressed="false">♫ 开启音乐</button></div><p class="hint"><small>原创娱乐测试 · 答案仅在当前页面计算</small></p><p class="desktop-hint">手机上玩体验更佳 · 12 道题，48 种结果卡</p></main>
+<script>
+const traits=["小太阳","月亮","云朵","烟花"];
+const icons=["☀️","🌙","☁️","🎆"];
+const questions=[
+["朋友说「我没事，你早点睡」，你会回什么？",["明天出来吃饭？我来挑地方。","你今天发的那个句号，有点不像你。","好。我手机开着，你想说就发。","下楼，我请你去买冰淇淋。"]],
+["朋友带了个你完全不认识的人来聚餐。",["把菜单递过去，顺便介绍一下大家。","先听听对方聊什么，找到他熟悉的话题。","往里挪个位置，等熟起来再聊。","提议每个人点一道别人猜不到他会点的菜。"]],
+["出去玩时，原本订好的店突然打烊了。",["问大家现在最想吃什么，再一起找一家。","先问那个一路没说话的朋友累不累。","找个地方坐会儿，晚点再决定。","拐进没走过的那条巷子，看看能找到什么。"]],
+["朋友说她很想学一件新东西，却怕做不好。",["我陪你报第一节课。","你最怕卡在哪一步？我们先聊那一步。","先试一次，想停也可以。","挑个晚上，我们一起做个最离谱的入门作品。"]],
+["群聊冷了三天，你今天正好刷到旧合照。",["发照片，顺便约个周末。","翻到那张少了一人的合照，单独问问她最近怎样。","发给照片里的朋友，不急着找话题。","把照片做成表情包，发群里让大家认领。"]],
+["朋友生日快到了，你最可能准备什么？",["把大家约到她最喜欢的地方。","挑一件她随口提过、后来忘了买的东西。","写张短卡片，约她改天慢慢喝一杯。","设计三个线索，让她自己找到礼物。"]],
+["好久没见的朋友突然有两个小时空闲。",["问她想不想顺便叫上其他朋友。","带她去安静一点的地方，听听近况。","买两杯喝的，沿河走一圈。","请她在地图上闭眼点一下，就去那里。"]],
+["朋友要去一个新城市生活，你想留下什么？",["拉个小群，以后有空继续约。","记下她搬家那天，到时候问一句到了没。","告诉她，下次回来随时可以找我坐坐。","做一张没完成的旅行清单，下次见面继续勾。"]],
+["周六有空，你想见见朋友。",["先发一个具体时间，问她来不来。","等她提起想出门，再把周六留给她。"]],
+["有家店你很想和朋友一起去。",["把地址发过去，直接问她哪天有空。","先收藏起来，等她下次约我时再提。"]],
+["朋友累了一天，你第一件会做的事是？",["发条语音，让她知道我听进去了。","帮她带点吃的，或接手一件手边的小事。"]],
+["朋友第一次做公开分享，结束后有点沮丧。",["告诉她我记住了哪句话，为什么喜欢。","把现场拍到的照片整理好，发给她留念。"]]
+];
+const profiles=[
+[null,["会留灯的小太阳","你把大家约到一起，也记得给最后进门的人留个位子。"],["照着云的小太阳","你喜欢张罗聚会，也愿意陪朋友提前离场，去街上散会儿步。"],["带火花的小太阳","你说出来吃饭，最后总能让大家多出一段可讲的故事。"]],
+[["借来阳光的月亮","你最先听出那句「还好」里的犹豫，也会认真把下一次见面约下来。"],null,["披着云的月亮","你听出了她有话没说完，替她把话头留着，等她下次愿意说。"],["放烟花的月亮","你先发现她今天话少，然后问她要不要出门买冰淇淋。"]],
+[["晒太阳的云朵","你喜欢各做各的。谁想出来坐坐，你总有一把空椅子。"],["会听雨的云朵","你可以陪朋友半天没说几句话，回去后却还记得她最在意的那一句。"],null,["揣着烟花的云朵","你平时爱慢慢走，路过没见过的小店，也会突然拉朋友进去看一眼。"]],
+[["请大家入场的烟花","你能把临时起意变成一场出门计划，还会问那位安静的朋友要不要一起来。"],["会读空气的烟花","你总能想出新玩法，也最早看出谁其实想早点回家。"],["会慢下来的烟花","你带朋友去冒险，也能在计划落空时买两杯喝的，陪她坐到天黑。"],null]
+];
+const markLabels=[
+ ["约饭我挑地方","读出那个句号","手机一直开着","下楼买冰淇淋"],
+ ["递菜单介绍大家","先听他聊什么","挪位置慢慢聊","猜不到的菜"],
+ ["问大家想吃什么","问沉默的朋友","先坐下再说","拐进陌生小巷"],
+ ["陪你上第一节","先聊怕的那步","先试一次再看","做个离谱作品"],
+ ["发照片约周末","单独问问她","发给照片里的人","做成表情包"],
+ ["约到她爱去的地方","记得随口那句","写张短卡片","设计三个线索"],
+ ["问问要不要叫人","安静听近况","买两杯沿河走","闭眼点地图"],
+ ["拉个小群","记下搬家那天","随时来坐坐","没完成的清单"],
+ ["直接发时间","等她先开口"],
+ ["直接发地址","先收藏起来"],
+ ["发条语音","带吃的接手小事"],
+ ["说出记住的那句","整理照片发给她"]
+];
+const styles=[
+["主动约人 · 擅长开口","会把见面的日子定下来，也会当面说出那句「我挺想你的」。"],
+["主动约人 · 用行动照顾","你会先约好时间，见面时顺手带上她惦记的那份小吃。"],
+["等你来约 · 擅长开口","你愿意等朋友选时间。见了面，你会告诉她这阵子哪件事让你想起了她。"],
+["等你来约 · 用行动照顾","你很少抢着发起聚会，但朋友一叫你，你会记得她上次忘在你这儿的东西。"]
+];
+const palettes=[["#ffe8ac","#603f27"],["#e6dcff","#46346d"],["#dfeef8","#23495c"],["#ffdce7","#743250"]];
+function score(answers){
+ const counts=[0,0,0,0], last=[-1,-1,-1,-1];
+ answers.slice(0,8).forEach((selected,i)=>{
+  selected.forEach(answer=>{counts[answer]+=12/selected.length;last[answer]=i;});
+ });
+ const [main,secondary]=[0,1,2,3].sort((a,b)=>counts[b]-counts[a]||last[b]-last[a]||a-b);
+ const axis=(first,second)=>second.length===1?second[0]:first.length===1?first[0]:0;
+ const style=axis(answers[8],answers[9])*2+axis(answers[10],answers[11]);
+ return {main,secondary,style};
+}
+const app=document.getElementById("app");
+const STORE_KEY="friend-portrait-progress";
+function loadProgress(){
+ try{return JSON.parse(localStorage.getItem(STORE_KEY))||{count:0,last:"",seen:[]};}
+ catch{return {count:0,last:"",seen:[]};}
+}
+function saveProgress(progress){
+ try{localStorage.setItem(STORE_KEY,JSON.stringify(progress));}catch{}
+}
+document.addEventListener("pointerdown",function(e){
+ const target=e.target.closest("button,a.download");
+ if(!target||target.disabled) return;
+ const box=target.getBoundingClientRect();
+ const size=Math.max(box.width,box.height)*2.2;
+ const dot=document.createElement("span");
+ dot.className="ripple";
+ dot.style.width=dot.style.height=size+"px";
+ dot.style.left=(e.clientX-box.left-size/2)+"px";
+ dot.style.top=(e.clientY-box.top-size/2)+"px";
+ target.appendChild(dot);
+ setTimeout(function(){dot.remove();},620);
+});
+let index=0,answers=[];
+function focusHeading(){window.scrollTo(0,0);app.querySelector("h1,h2").focus({preventScroll:true});}
+function animate(element, effect){
+ element.classList.remove(effect);
+ void element.offsetWidth;
+ element.classList.add(effect);
+}
+function start(){
+ app.classList.remove("question-in","result-in");
+ app.innerHTML='<div class="art" aria-hidden="true">☀️ 🌙 ☁️ 🎆</div><h1 tabindex="-1">你在朋友眼里，<br>是什么系人格？</h1><p>从一条深夜消息开始，选出你更常做的事，每题只选一个。</p><p><small>免费 · 12 道题 · 48 种结果卡</small></p>'+(function(){const p=loadProgress();return p.count?'<p class="hint"><small>已测 '+p.count+' 次 · 上次是「'+p.last+'」</small></p>':'';})()+'<button id="begin" class="primary">开始测试</button>';
+ document.getElementById("begin").onclick=reset;
+}
+function reset(){index=0;answers=[];renderQuestion();}
+function renderQuestion(){
+ app.classList.remove("result-in");
+ animate(app,"question-in");
+ const [title,rawOptions]=questions[index];
+ const options=questions[index].slice(1).flat();
+ const order=options.map((_,i)=>(i+index)%options.length);
+ app.innerHTML='<small>第 '+(index+1)+' / '+questions.length+' 题</small><progress aria-label="答题进度" value="'+(index+1)+'" max="12"></progress><h2 tabindex="-1">'+title+'</h2><small>请选择一个最符合你的选项</small><div class="choices" role="radiogroup" aria-label="第 '+(index+1)+' 题，共 '+options.length+' 个选项">'+order.map((i,pos)=>'<button type="button" role="radio" data-option="'+i+'" aria-checked="'+(answers[index]?.includes(i)??false)+'" tabindex="'+(answers[index]?.includes(i)||(!answers[index]&&pos===0)?0:-1)+'">'+options[i]+'</button>').join("")+'</div><div class="row"><button id="prev">'+(index?"上一题":"回首页")+'</button><button class="primary" id="next" '+(!answers[index]?.length?"disabled":"")+'>'+(index===11?"查看结果":"下一题")+'</button></div>';
+ const next=document.getElementById("next");
+ const buttons=[...app.querySelectorAll("[data-option]")];
+ const choose=function(button){
+  const choice=Number(button.dataset.option);
+  answers[index]=[choice];
+  animate(button,"picked");
+  buttons.forEach(item=>{
+   const on=item===button;
+   item.setAttribute("aria-checked",String(on));
+   item.tabIndex=on?0:-1;
+  });
+  next.disabled=false;
+ };
+ buttons.forEach(function(button,pos){
+  button.onclick=()=>choose(button);
+  button.onkeydown=function(e){
+   let target=null;
+   if(e.key==="ArrowDown"||e.key==="ArrowRight") target=(pos+1)%buttons.length;
+   else if(e.key==="ArrowUp"||e.key==="ArrowLeft") target=(pos-1+buttons.length)%buttons.length;
+   else if(e.key==="Home") target=0;
+   else if(e.key==="End") target=buttons.length-1;
+   if(target!==null){e.preventDefault();choose(buttons[target]);buttons[target].focus();}
+  };
+ });
+ document.getElementById("prev").onclick=()=>{if(index){index--;renderQuestion();}else{start();focusHeading();}};
+ next.onclick=()=>{if(index===11){renderResult();}else{index++;renderQuestion();}};
+ focusHeading();
+}
+function makeCard(main,secondary,style,title,description){
+ const canvas=document.createElement("canvas");canvas.width=720;canvas.height=880;
+ const ctx=canvas.getContext("2d");
+ const [light,dark]=palettes[main];
+ const gradient=ctx.createLinearGradient(0,0,720,880);
+ gradient.addColorStop(0,light);gradient.addColorStop(1,palettes[secondary][0]);
+ ctx.fillStyle=gradient;ctx.fillRect(0,0,720,880);
+ ctx.fillStyle="#fffaf3";ctx.beginPath();if(ctx.roundRect)ctx.roundRect(36,36,648,808,34);else ctx.rect(36,36,648,808);ctx.fill();
+ ctx.textAlign="center";ctx.fillStyle=dark;
+ ctx.font="25px sans-serif";ctx.fillText("朋友眼里的我",360,120);
+ ctx.font="100px sans-serif";ctx.fillText(icons[main]+" "+icons[secondary],360,256);
+ ctx.font="bold 52px sans-serif";ctx.fillText(title,360,365,578);
+ ctx.font="28px sans-serif";ctx.fillText(traits[main]+" × "+traits[secondary],360,425);
+ ctx.font="bold 30px sans-serif";ctx.fillText(styles[style][0],360,508);
+ ctx.font="29px sans-serif";
+ let line="", y=595;
+ for(const char of description){if(ctx.measureText(line+char).width>515){ctx.fillText(line,360,y);line="";y+=47;}line+=char;}
+ if(line)ctx.fillText(line,360,y);
+ ctx.font="22px sans-serif";ctx.fillText("原创娱乐测试",360,785);
+ return canvas.toDataURL("image/png");
+}
+function renderResult(){
+ app.classList.remove("question-in");
+ animate(app,"result-in");
+ const {main,secondary,style}=score(answers);
+ const [title,description]=profiles[main][secondary];
+ const [label,detail]=styles[style];
+ const progress=loadProgress();
+ const isNew=!progress.seen.includes(title);
+ if(isNew) progress.seen.push(title);
+ progress.count=(progress.count||0)+1;
+ progress.last=title;
+ saveProgress(progress);
+ const badge=isNew?'<span class="badge">新结果</span>':'<span class="badge muted">又测到这个</span>';
+ const marks=answers.map(function(sel,i){return "<span>"+(sel&&sel[0]!==undefined?markLabels[i][sel[0]]:"")+"</span>";}).join("");
+ app.innerHTML='<small>你的测试结果'+badge+'</small><h2 tabindex="-1">'+icons[main]+icons[secondary]+' '+title+'</h2><p><strong>'+label+'</strong></p><p>'+description+'</p><p>'+detail+'</p><div class="fingerprint" aria-label="你的十二个选择">'+marks+'</div><div id="card-area"></div><div class="row"><button id="edit">返回改答案</button><button id="again">再测一次</button></div>';
+ const layer=document.createElement("div");
+ layer.setAttribute("aria-hidden","true");
+ layer.style.cssText="position:absolute;inset:0;overflow:hidden;pointer-events:none";
+ const confettiColors=["#50396e","#ffe8ac","#e6dcff","#dfeef8","#ffdce7"];
+ for(let i=0;i<16;i++){
+  const bit=document.createElement("i");
+  bit.className="confetti";
+  bit.style.left=(Math.random()*100)+"%";
+  bit.style.background=confettiColors[i%confettiColors.length];
+  bit.style.setProperty("--dur",(1.5+Math.random()*1.3)+"s");
+  bit.style.setProperty("--delay",(Math.random()*0.6)+"s");
+  bit.style.setProperty("--dist",(140+Math.random()*300)+"px");
+  layer.appendChild(bit);
+ }
+ app.appendChild(layer);
+ setTimeout(function(){layer.remove();},3400);
+ document.getElementById("edit").onclick=renderQuestion;
+ document.getElementById("again").onclick=reset;
+ try{
+  const url=makeCard(main,secondary,style,title,description);
+  const area=document.getElementById("card-area");
+  const image=new Image();image.src=url;image.alt=title+"的结果卡";
+  const actions=document.createElement("div");actions.className="row";
+  const link=document.createElement("a");link.className="download primary";link.href=url;link.download=title+"-结果卡.png";link.textContent="保存结果卡";
+  actions.appendChild(link);
+  const hint=document.createElement("p");hint.className="hint";hint.innerHTML="<small>如果按钮没有下载，可以长按图片保存。</small>";
+  area.append(image,actions,hint);
+  fetch(url).then(function(response){return response.blob();}).then(function(blob){
+   const file=new File([blob],title+"-结果卡.png",{type:"image/png"});
+   if(!navigator.canShare||!navigator.canShare({files:[file]})) return;
+   const share=document.createElement("button");share.textContent="分享给朋友";
+   share.onclick=async()=>{
+    try{await navigator.share({files:[file],title:"朋友眼里的我 · "+title,text:"我在「朋友眼里的我」测出了「"+title+"」，你呢？"});}
+    catch(error){if(!error||error.name!=="AbortError") share.textContent="分享失败，可保存图片";}
+   };
+   actions.appendChild(share);
+  }).catch(function(){});
+ }catch{document.getElementById("card-area").textContent="暂时无法生成图片，你可以截图保存结果。";}
+ focusHeading();
+}
+start();
+const musicButton=document.getElementById("music");
+const AudioEngine=window.AudioContext||window.webkitAudioContext;
+let musicContext, musicGain, musicTimer, beat=0, nextNote=0, resumeOnVisible=false;
+const melody=[72,76,79,76,74,77,81,77,71,74,79,74,72,76,84,79,69,72,76,72,69,74,77,74,71,74,77,74,72,76,79,76];
+const bass=[48,50,43,48,45,50,43,48];
+function pluck(note,when,volume,length){
+ const tone=musicContext.createOscillator(), envelope=musicContext.createGain();
+ tone.type="sine";tone.frequency.value=440*2**((note-69)/12);
+ envelope.gain.setValueAtTime(0.0001,when);
+ envelope.gain.exponentialRampToValueAtTime(volume,when+0.025);
+ envelope.gain.exponentialRampToValueAtTime(0.0001,when+length);
+ tone.connect(envelope).connect(musicGain);tone.start(when);tone.stop(when+length);
+}
+function scheduleMusic(){
+ if(nextNote<musicContext.currentTime) nextNote=musicContext.currentTime+0.03;
+ while(nextNote<musicContext.currentTime+0.16){
+  pluck(melody[beat],nextNote,0.12,0.56);
+  if(beat%4===0) pluck(bass[beat/4],nextNote,0.13,1.08);
+  beat=(beat+1)%melody.length;nextNote+=0.36;
+ }
+}
+musicButton.onclick=async()=>{
+ musicButton.disabled=true;
+ try{
+  if(musicTimer!==undefined){
+   clearInterval(musicTimer);musicTimer=undefined;musicGain.gain.value=0;
+   musicButton.setAttribute("aria-pressed","false");musicButton.textContent="♫ 开启音乐";
+   await musicContext.suspend();
+  }else{
+   if(!AudioEngine) throw Error("unsupported");
+   if(!musicContext){musicContext=new AudioEngine();musicGain=musicContext.createGain();musicGain.connect(musicContext.destination);}
+   await musicContext.resume();musicGain.gain.value=0.20;
+   nextNote=musicContext.currentTime+0.04;scheduleMusic();musicTimer=setInterval(scheduleMusic,80);
+   musicButton.setAttribute("aria-pressed","true");musicButton.textContent="♫ 关闭音乐";
+  }
+ }catch{musicButton.textContent="音乐暂不可用，点此重试";}
+ finally{musicButton.disabled=false;}
+};
+document.addEventListener("visibilitychange",async()=>{
+ if(!musicContext) return;
+ if(document.hidden){
+  if(musicTimer!==undefined){
+   resumeOnVisible=true;
+   clearInterval(musicTimer);musicTimer=undefined;
+   try{await musicContext.suspend();}catch{}
+  }
+ }else if(resumeOnVisible){
+  resumeOnVisible=false;
+  try{
+   await musicContext.resume();
+   nextNote=musicContext.currentTime+0.04;
+   scheduleMusic();
+   musicTimer=setInterval(scheduleMusic,80);
+  }catch{}
+ }
+});
+</script>
+</body>
+</html>
