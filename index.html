@@ -45,6 +45,7 @@ button,a.download{font:inherit;color:inherit;min-height:46px;border:1px solid #d
 .musicbar{display:flex;justify-content:center;margin-top:6px}
 .musicbar button{font-size:13px;padding:7px 16px;min-height:40px;border-radius:22px;background:#fffcf8;color:#655673}
 .desktop-hint{display:none}
+.credit{text-align:center;margin:22px 0 0;font-size:13px;letter-spacing:.02em;color:#8a7b9c}
 @media (min-width:700px){body{background-image:radial-gradient(rgba(80,57,110,.10) 1px,transparent 1px),radial-gradient(rgba(133,92,193,.13) 1px,transparent 1px),radial-gradient(ellipse at 15% 8%,#fbe5e6,transparent 48%),radial-gradient(ellipse at 90% 70%,#e2dbff,transparent 65%),#f8f3ed;background-size:32px 32px,32px 32px,auto,auto,auto;background-position:0 0,16px 16px,0 0,0 0,0 0}.desktop-hint{display:block;text-align:center;margin-top:16px;font-size:12px;color:#7a6b8c}}
 button,a.download{position:relative;overflow:hidden;transition:transform .16s ease,background .2s ease,border-color .2s ease}
 button:not(:disabled):active{transform:scale(.96)}
@@ -61,7 +62,7 @@ button:not(:disabled):active{transform:scale(.96)}
 </style>
 </head>
 <body>
-<main><section id="app"></section><div class="musicbar"><button id="music" aria-pressed="false">♫ 开启音乐</button></div><p class="hint"><small>原创娱乐测试 · 答案仅在当前页面计算</small></p><p class="desktop-hint">手机上玩体验更佳 · 12 道题，48 种结果卡</p></main>
+<main><section id="app"></section><div class="musicbar"><button id="music" aria-pressed="false">♫ 开启音乐</button></div><p class="hint"><small>原创娱乐测试 · 答案仅在当前页面计算</small></p><p class="desktop-hint">手机上玩体验更佳 · 12 道题，48 种结果卡</p><p class="credit">Powered by 他说</p></main>
 <script>
 const traits=["小太阳","月亮","云朵","烟花"];
 const icons=["☀️","🌙","☁️","🎆"];
@@ -204,7 +205,7 @@ function makeCard(main,secondary,style,title,description){
  let line="", y=595;
  for(const char of description){if(ctx.measureText(line+char).width>515){ctx.fillText(line,360,y);line="";y+=47;}line+=char;}
  if(line)ctx.fillText(line,360,y);
- ctx.font="22px sans-serif";ctx.fillText("原创娱乐测试",360,785);
+ ctx.font="22px sans-serif";ctx.fillText("Powered by 他说",360,785);
  return canvas.toDataURL("image/png");
 }
 function renderResult(){
