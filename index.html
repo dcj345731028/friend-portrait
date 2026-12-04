@@ -280,8 +280,8 @@ function pluck(note,when,volume,length){
 function scheduleMusic(){
  if(nextNote<musicContext.currentTime) nextNote=musicContext.currentTime+0.03;
  while(nextNote<musicContext.currentTime+0.16){
-  pluck(melody[beat],nextNote,0.12,0.56);
-  if(beat%4===0) pluck(bass[beat/4],nextNote,0.13,1.08);
+  pluck(melody[beat],nextNote,0.18,0.56);
+  if(beat%4===0) pluck(bass[beat/4],nextNote,0.20,1.08);
   beat=(beat+1)%melody.length;nextNote+=0.36;
  }
 }
@@ -295,7 +295,7 @@ musicButton.onclick=async()=>{
   }else{
    if(!AudioEngine) throw Error("unsupported");
    if(!musicContext){musicContext=new AudioEngine();musicGain=musicContext.createGain();musicGain.connect(musicContext.destination);}
-   await musicContext.resume();musicGain.gain.value=0.20;
+   await musicContext.resume();musicGain.gain.value=0.55;
    nextNote=musicContext.currentTime+0.04;scheduleMusic();musicTimer=setInterval(scheduleMusic,80);
    musicButton.setAttribute("aria-pressed","true");musicButton.textContent="♫ 关闭音乐";
   }
